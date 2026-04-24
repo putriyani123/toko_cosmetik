@@ -22,3 +22,6 @@ Route::get('/', function () {
 Route::get('home', function () {
     return view('home.index');
 });
+Route::get('cosmetic', function () {
+    return view('cosmetic');
+});
